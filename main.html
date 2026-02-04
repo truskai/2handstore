@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <h5>by Zaporojec🐍</h5>
+    <h1>Snake</h1>
+
+        <div class="snake"></div>
+
+    <style>
+        .playground{
+            height: 500px;
+            width: 500px;
+            border: 1px solid black;
+            margin-left: 41%;
+        }
+        h1{
+            margin-left: 50%;
+        }
+        h5{
+            margin-left: 50%;
+        }
+        .snake{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            border-radius: 50px 40px 40px 50px;
+        }
+    </style>
+    <script>
+        let bot = document.querySelector(".snake");
+        let x = 0;
+        let y = 0;
+
+        document.addEventListener('keydown', (e) => {
+            if(e.key === "d" || e.key === "в"){
+                x = x + 20;
+                bot.style.left = `${x}px`;
+            }
+            if(e.key === "ф" || e.key === "a"){
+                x = x - 20;
+                bot.style.left = `${x}px`;
+            }
+            if(e.key === "ц" || e.key === "w"){
+                x = x + 20;
+                bot.style.top = `${x}px`;
+            }
+            if(e.key === "s" || e.key === "ы"){
+                x = x - 20;
+                bot.style.top = `${x}px`;
+            }
+        })
+    </script>
+</body>
+</html>
